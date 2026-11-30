@@ -542,8 +542,32 @@
   </url>
   <url>
     <loc>https://www.vyteralabs.com/learn/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.vyteralabs.com/learn/are-you-actually-getting-stronger/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.vyteralabs.com/learn/what-end-to-end-encryption-protects/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.vyteralabs.com/learn/why-your-100m-time-needs-a-footnote/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.vyteralabs.com/learn/how-to-tell-what-a-qr-code-will-do/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
