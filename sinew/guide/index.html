@@ -42,7 +42,7 @@
   <h1>User Guide</h1>
   <p class="meta"><strong>Publisher:</strong> Vytera Labs Ltd&ensp;·&ensp;<strong>For:</strong> Sinew on iPhone&ensp;·&ensp;<a href="mailto:info@vyteralabs.com">info@vyteralabs.com</a></p>
 
-  <p>Sinew is a strength and cardio workout tracker that stays on your phone. Pick an exercise by muscle group, log sets in a few taps, and let the app tell you — honestly — whether you are progressing. Everything runs on your device: there is no account and nothing to sign in to.</p>
+  <p>Sinew is a strength, cardio and stretching tracker that stays on your phone. Pick an exercise by muscle group, log sets in a few taps, and let the app tell you — honestly — whether you are progressing. Everything runs on your device: there is no account and nothing to sign in to.</p>
 
   <div class="note">
     <strong>If you read nothing else</strong>
@@ -82,7 +82,7 @@
     <tbody>
     <tr><td><strong>Home</strong></td><td data-label="What it is for">Today at a glance: your streak, this week's sets and cardio minutes, quick-start buttons and your last workout. With Oura connected (Pro) it also carries today's readiness call.</td></tr>
     <tr><td><strong>Train</strong></td><td data-label="What it is for">Start a workout, log it, and look back through your history.</td></tr>
-    <tr><td><strong>Cardio</strong></td><td data-label="What it is for">Log runs, rides, rows, swims, walks and intervals; weekly load, pace trends and best efforts.</td></tr>
+    <tr><td><strong>Cardio</strong></td><td data-label="What it is for">Start a live cardio session or log one afterwards: runs, rides, rows, swims, walks and intervals; weekly load, pace trends and best efforts.</td></tr>
     <tr><td><strong>Stretch</strong></td><td data-label="What it is for">Start a stretching session, keep your routines, and browse the stretch library by area.</td></tr>
     <tr><td><strong>Progress</strong></td><td data-label="What it is for">Exercise trends, muscle balance, suggestions and the readout.</td></tr>
     <tr><td><strong>Settings</strong></td><td data-label="What it is for">Units and increment, rest timer, theme, Apple Health, Wearables, Intelligence, Sinew Pro, backup and deletion, support.</td></tr>
@@ -112,14 +112,18 @@
   </ul>
 
   <div class="section"><h2 id="templates">3. Templates and history</h2></div>
-  <p>A template is a saved list of exercises — “Push day”, say — that you can start a workout from, so a routine you repeat does not have to be rebuilt each time. A template can hold stretches as well, or nothing but stretches; see <a href="#stretch">section 5</a>. Build one on the Train tab, start from a starter programme, or save any finished workout as a template: you are asked for its name.</p>
+  <p>A template is a saved list of exercises — “Push day”, say — that you can start a workout from, so a routine you repeat does not have to be rebuilt each time. A template can hold cardio and stretches as well as exercises, or only one of them; see <a href="#cardio">section 4</a> and <a href="#stretch">section 5</a>. Build one on the Train tab, start from a starter programme, or save any finished workout as a template: you are asked for its name.</p>
   <p>When you start a template, Sinew asks where the sets should come from: <strong>last session’s sets and weights</strong>, the <strong>template defaults</strong>, or <strong>sets and reps only</strong> with no weights. It only asks when there is a real choice.</p>
   <p>When you finish a workout started from a template, you can save that session’s sets, weights and reps as the template’s defaults, so next time starts from today. The template editor shows each exercise’s defaults, such as 3 × 8 · 60 kg.</p>
+  <p>Mid-session, a template’s contents can be added in one go: the exercise and stretch pickers each list your templates with <strong>Add all</strong>, and <strong>Add cardio</strong> offers the cardio from any template that has some.</p>
   <p>History lists every saved workout with per-workout detail. Open one to repeat it, save it as a template or delete it.</p>
 
   <div class="section"><h2 id="cardio">4. Cardio</h2></div>
   <p>On the <strong>Cardio</strong> tab, tap to log a session: the activity (run, bike, row, swim, walk, HIIT or other), duration, distance, average heart rate, RPE and notes. Distance follows the unit you set in Settings, kilometres or miles.</p>
   <p>Out of that you get your weekly load in minutes and distance, a pace trend for each activity, and your best efforts. The trend reads all of your history.</p>
+  <h3>A live cardio session</h3>
+  <p>To log cardio as you do it, tap <strong>Start cardio session</strong> on the Cardio tab. If you have templates with cardio in them you are offered those, or <strong>Start empty</strong>. A session opens with the clock running; add cardio blocks, tick each one off as you finish it, and add lifts or stretching to the same session if you like. When you finish, ticked cardio is saved to your cardio log.</p>
+  <p><strong>New cardio template</strong> on the same tab builds a template that leads with cardio. In any workout, <strong>Add cardio</strong> adds one block, or the cardio from a template.</p>
   <h3>Importing from Apple Health</h3>
   <p>Workouts recorded by an Apple Watch or by another app can be imported from Apple Health, so a tracked run does not have to be typed in again. Imports are de-duplicated: a workout that is already in Sinew is not added a second time, and a session you logged in Sinew is not counted again when your watch's copy of it syncs. This also works for a session logged later for an earlier day, matched by activity, date and length. Connect Apple Health first, as described next.</p>
 
@@ -169,7 +173,7 @@
   <p>So 100&nbsp;kg for 5 reps gives an e1RM of 100 × (1 + 5 ÷ 30) ≈ 116.7&nbsp;kg, and 90&nbsp;kg for 10 reps gives 120&nbsp;kg — the second set implies the stronger lifter, even though the bar was lighter. It is an estimate, best for moderate rep ranges, and it is the same formula for everyone, which is what makes your sessions comparable with each other.</p>
 
   <h3>What “vs trend” means</h3>
-  <p>Sinew fits a trend line through an exercise's e1RM over all of your history. Your latest session is then compared with where that line says you should be, and the difference is shown as a percentage. <em>2.1% above trend</em> means last session was slightly ahead of your own recent trajectory; a figure below trend means it fell short of it. Top set and volume are tracked alongside, so a day where the bar was lighter but the work was greater is not misread.</p>
+  <p>Sinew fits a trend line through an exercise's e1RM over all of your history. Your latest session is then compared with where that line says you should be, and the difference is shown as a percentage. <em>2.1% above trend</em> means last session was slightly ahead of your own recent trajectory; a figure below trend means it fell short of it. A session within 2% of the line, either way, reads <em>on trend</em>: a gap that small is day-to-day noise, not a drop. Top set and volume are tracked alongside, so a day where the bar was lighter but the work was greater is not misread.</p>
 
   <h3>The three assessments</h3>
   <div class="table-wrap"><table>
