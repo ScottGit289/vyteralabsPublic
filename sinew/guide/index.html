@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>User Guide — Sinew · Vytera Labs</title>
-<meta name="description" content="How to use Sinew: logging a workout, templates, cardio and Apple Health, reading your trends and the estimated 1RM, muscle balance, suggestions, on-device intelligence, Oura, Sinew Pro and backing up your data." />
+<meta name="description" content="How to use Sinew: logging a workout, templates, cardio, stretching and Apple Health, reading your trends and the estimated 1RM, muscle balance, suggestions, on-device intelligence, Oura, Sinew Pro and backing up your data." />
 <link rel="canonical" href="https://www.vyteralabs.com/sinew/guide/" />
 <meta name="theme-color" content="#0B1017" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -60,16 +60,17 @@
     <li><a href="#logging">2. Logging a workout, step by step</a></li>
     <li><a href="#templates">3. Templates and history</a></li>
     <li><a href="#cardio">4. Cardio</a></li>
-    <li><a href="#health">5. Apple Health</a></li>
-    <li><a href="#trends">6. Reading your trends</a></li>
-    <li><a href="#balance">7. Muscle balance</a></li>
-    <li><a href="#suggest">8. Suggestions by area</a></li>
-    <li><a href="#readout">9. The readout and on-device intelligence</a></li>
-    <li><a href="#oura">10. Oura Ring (Pro)</a></li>
-    <li><a href="#units">11. Units, increments and the rest timer</a></li>
-    <li><a href="#data">12. Backup, import and delete</a></li>
-    <li><a href="#pro">13. Sinew Pro</a></li>
-    <li><a href="#help">14. When something is wrong</a></li>
+    <li><a href="#stretch">5. Stretching</a></li>
+    <li><a href="#health">6. Apple Health</a></li>
+    <li><a href="#trends">7. Reading your trends</a></li>
+    <li><a href="#balance">8. Muscle balance</a></li>
+    <li><a href="#suggest">9. Suggestions by area</a></li>
+    <li><a href="#readout">10. The readout and on-device intelligence</a></li>
+    <li><a href="#oura">11. Oura Ring (Pro)</a></li>
+    <li><a href="#units">12. Units, increments and the rest timer</a></li>
+    <li><a href="#data">13. Backup, import and delete</a></li>
+    <li><a href="#pro">14. Sinew Pro</a></li>
+    <li><a href="#help">15. When something is wrong</a></li>
   </ul>
 
   <div class="section"><h2 id="start">1. Getting started</h2></div>
@@ -82,6 +83,7 @@
     <tr><td><strong>Home</strong></td><td data-label="What it is for">Today at a glance: your streak, this week's sets and cardio minutes, quick-start buttons and your last workout. With Oura connected (Pro) it also carries today's readiness call.</td></tr>
     <tr><td><strong>Train</strong></td><td data-label="What it is for">Start a workout, log it, and look back through your history.</td></tr>
     <tr><td><strong>Cardio</strong></td><td data-label="What it is for">Log runs, rides, rows, swims, walks and intervals; weekly load, pace trends and best efforts.</td></tr>
+    <tr><td><strong>Stretch</strong></td><td data-label="What it is for">Start a stretching session, keep your routines, and browse the stretch library by area.</td></tr>
     <tr><td><strong>Progress</strong></td><td data-label="What it is for">Exercise trends, muscle balance, suggestions and the readout.</td></tr>
     <tr><td><strong>Settings</strong></td><td data-label="What it is for">Units and increment, rest timer, theme, Apple Health, Wearables, Intelligence, Sinew Pro, backup and deletion, support.</td></tr>
     </tbody>
@@ -97,7 +99,7 @@
     <li><strong>Log sets.</strong> Each set row has a weight stepper that moves by your chosen increment, a reps stepper and a tick to mark the set done. Tap the weight or reps to type a number instead. Ticking the last set adds the next one, prefilled.</li>
     <li><strong>Rest.</strong> After you tick a set, the rest timer starts on its own and counts down the seconds you set. It stays pinned under the header while you scroll. If you have turned it off in Settings, nothing happens and you carry on.</li>
     <li><strong>Finish.</strong> Tap <strong>Finish</strong>. The summary shows your volume, any personal bests hit and the change in estimated 1RM for each exercise, and the workout is saved.</li>
-    <li><strong>Apple Health.</strong> If you have connected Apple Health and turned on <strong>Write workouts</strong>, the completed workout is written to Health as well. It is opt-in and off until you turn it on; see <a href="#health">section 5</a>.</li>
+    <li><strong>Apple Health.</strong> If you have connected Apple Health and turned on <strong>Write workouts</strong>, the completed workout is written to Health as well. It is opt-in and off until you turn it on; see <a href="#health">section 6</a>.</li>
   </ol>
   <p>The workout in progress is saved after every change. If the phone dies, a call comes in or iOS closes the app, you pick up exactly where you were.</p>
   <h3>During a workout</h3>
@@ -110,7 +112,7 @@
   </ul>
 
   <div class="section"><h2 id="templates">3. Templates and history</h2></div>
-  <p>A template is a saved list of exercises — “Push day”, say — that you can start a workout from, so a routine you repeat does not have to be rebuilt each time. Build one on the Train tab, start from a starter programme, or save any finished workout as a template: you are asked for its name.</p>
+  <p>A template is a saved list of exercises — “Push day”, say — that you can start a workout from, so a routine you repeat does not have to be rebuilt each time. A template can hold stretches as well, or nothing but stretches; see <a href="#stretch">section 5</a>. Build one on the Train tab, start from a starter programme, or save any finished workout as a template: you are asked for its name.</p>
   <p>When you start a template, Sinew asks where the sets should come from: <strong>last session’s sets and weights</strong>, the <strong>template defaults</strong>, or <strong>sets and reps only</strong> with no weights. It only asks when there is a real choice.</p>
   <p>When you finish a workout started from a template, you can save that session’s sets, weights and reps as the template’s defaults, so next time starts from today. The template editor shows each exercise’s defaults, such as 3 × 8 · 60 kg.</p>
   <p>History lists every saved workout with per-workout detail. Open one to repeat it, save it as a template or delete it.</p>
@@ -121,12 +123,44 @@
   <h3>Importing from Apple Health</h3>
   <p>Workouts recorded by an Apple Watch or by another app can be imported from Apple Health, so a tracked run does not have to be typed in again. Imports are de-duplicated: a workout that is already in Sinew is not added a second time, and a session you logged in Sinew is not counted again when your watch's copy of it syncs. This also works for a session logged later for an earlier day, matched by activity, date and length. Connect Apple Health first, as described next.</p>
 
-  <div class="section"><h2 id="health">5. Apple Health</h2></div>
+  <div class="section"><h2 id="stretch">5. Stretching</h2></div>
+  <p>The <strong>Stretch</strong> tab holds a library of 91 stretches and a set of routines. Every stretch is logged as one or more <strong>timed holds</strong>, and each comes with a one-line cue on how to do it. Sixty are static holds; 31 are dynamic drills, such as leg swings and A-skips, which suit a warm-up.</p>
+  <h3>A stretching session, step by step</h3>
+  <ol>
+    <li><strong>Start.</strong> Tap <strong>Start stretching</strong> on the Stretch tab. A session opens with the stretch picker in front of it. If a workout is already in progress the button reads <strong>Add stretching to your session</strong>, and the stretches join that workout instead.</li>
+    <li><strong>Pick stretches.</strong> Choose an area — Neck, Shoulders, Chest, Arms &amp; wrists, Upper back, Lower back, Hips, Glutes, Hamstrings, Quads, Calves, Ankles &amp; feet or Full body — or search by name, such as “hamstring”, “hip flexor” or “pigeon”. Tap each stretch you want, then <strong>Done</strong>. One of your routines can be added whole with <strong>Add all</strong>.</li>
+    <li><strong>Set the time.</strong> Each stretch appears with one hold, at the time you held it last session or the library default, which is 30 seconds for most static stretches. The seconds stepper moves in steps of 5. A stretch done on each side gets a left hold and a right hold.</li>
+    <li><strong>Hold.</strong> Tap <strong>Start</strong> beside a hold. The countdown is pinned under the header, like the rest timer, with <strong>+15s</strong> to extend it and <strong>Stop</strong> to cancel. At zero the hold ticks itself off and the phone buzzes, so you do not have to watch the screen. You can also tick a hold done by hand.</li>
+    <li><strong>More rounds.</strong> <strong>Add hold</strong>, or <strong>Add round (both sides)</strong>, repeats the stretch at the same time. <strong>Remove last</strong> takes a round away. The arrows reorder stretches and the cross removes one.</li>
+    <li><strong>Finish.</strong> Tap <strong>Finish</strong>. The summary carries a stretching line with the number of stretches and the time held. Only holds you ticked are saved.</li>
+  </ol>
+  <p>In any workout, <strong>Add stretching</strong> at the foot of the session opens the same picker, so a warm-up or cool-down sits in the same session as your lifting. Stretching is kept apart from your strength numbers: it does not count towards volume, records or trends.</p>
+  <h3>Routines</h3>
+  <p>A routine is a template made of stretches. <strong>Your routines</strong> on the Stretch tab lists them: tap one to start it, or press and hold to edit it. In the editor, tap a stretch to change its hold time or its number of rounds, and use the arrows to reorder.</p>
+  <p>There are three ways to get one. Tap <strong>New</strong> to build it from the library. Tap <strong>Add</strong> on a starter routine, which copies it into your routines for you to edit. Or save any finished session that included stretching as a template.</p>
+  <div class="table-wrap"><table>
+    <thead>
+      <tr><th scope="col">Starter routine</th><th scope="col">What it is for</th></tr>
+    </thead>
+    <tbody>
+    <tr><td><strong>Sprint warm-up</strong></td><td data-label="What it is for">Ten dynamic drills before sprinting or fast running: swings, mobility, then skips.</td></tr>
+    <tr><td><strong>Post-run cool-down</strong></td><td data-label="What it is for">Six static holds for the legs after a run or a track session.</td></tr>
+    <tr><td><strong>Hip mobility</strong></td><td data-label="What it is for">Six longer holds for stiff hips; good on a rest day.</td></tr>
+    <tr><td><strong>Full-body cool-down</strong></td><td data-label="What it is for">Nine holds, one for each major area, after a lifting session.</td></tr>
+    <tr><td><strong>Desk reset</strong></td><td data-label="What it is for">Eight stretches for the neck, chest and upper back after hours at a desk.</td></tr>
+    <tr><td><strong>Evening wind-down</strong></td><td data-label="What it is for">Five slow, easy holds on the floor before bed.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>The library and your week</h3>
+  <p>Under <strong>Library</strong>, pick an area to read its stretches: the cue, the default time, whether it is done on each side, and whether it is a hold or a dynamic drill. The top of the tab shows the minutes you have stretched and the number of sessions with stretching over the last 7 days. Sessions with stretching also appear in your history on the Train tab.</p>
+  <p class="muted small">The cues are brief reminders of how each stretch is done, not medical advice.</p>
+
+  <div class="section"><h2 id="health">6. Apple Health</h2></div>
   <p>Entirely optional, and read natively on the device through HealthKit — no sign-in, no relay, no network. Go to <strong>Settings → Apple Health</strong>, tap <strong>Connect</strong>, and tap Allow for the categories you want to share on Apple's permission sheet.</p>
   <p>Sinew asks to <strong>read</strong> workouts, body weight, resting heart rate, heart-rate variability and sleep, and uses them only for its own features on your device. It asks to <strong>write</strong> only one thing: your completed workouts, and only once you turn on <strong>Write workouts</strong> in the same screen.</p>
   <p>You can review or revoke any of this at any time in <strong>iOS Settings → Privacy &amp; Security → Health</strong>, or in the Health app under <strong>Sharing → Apps → Sinew</strong>. Permissions are granted per data type, so if an import seems to be missing something, check that the particular type is switched on there.</p>
 
-  <div class="section"><h2 id="trends">6. Reading your trends</h2></div>
+  <div class="section"><h2 id="trends">7. Reading your trends</h2></div>
   <p>The <strong>Progress</strong> tab opens on <strong>Exercise trends</strong>: every exercise you have logged, each with a trend arrow and the gap between your last session and its trend. Tap one for the detail screen — a chart of estimated 1RM over time, your top set, your volume, and the assessment in plain words.</p>
 
   <h3>What “e1RM” is</h3>
@@ -151,21 +185,21 @@
   <p>The assessment always carries the number behind it, in the form <em>“Bench press is progressing: e1RM +4.2% over 6 weeks; last session 2.1% above trend.”</em> Read the figure, not just the word: a plateau at a weight you have only just reached is a very different thing from a plateau that has lasted two months.</p>
   <p>Sinew Pro adds a <strong>progression forecast</strong> to each exercise, projecting the trend forward.</p>
 
-  <div class="section"><h2 id="balance">7. Muscle balance</h2></div>
+  <div class="section"><h2 id="balance">8. Muscle balance</h2></div>
   <p><strong>Progress → Muscle balance</strong> counts your hard sets this week for each muscle group and sets them against a target band of <strong>10 to 20 sets a week</strong>, an evidence-based range for building strength and muscle. Groups below the band are flagged as under-trained.</p>
   <p>The sets are counted from the exercises you log, by the muscle group they belong to, so a muscle you train with several exercises is credited with all of them. A 12-week view is where a chronic gap — the shoulders that have been under the band since spring — becomes visible.</p>
   <p>The band is a target, not an order. If your programme deliberately keeps a group low for a block, a flag there is expected.</p>
 
-  <div class="section"><h2 id="suggest">8. Suggestions by area</h2></div>
+  <div class="section"><h2 id="suggest">9. Suggestions by area</h2></div>
   <p><strong>Progress → Suggest</strong> asks which area you want to improve, then ranks exercises for it. The order favours the movement patterns you have trained least recently and keeps the equipment varied, and every suggestion carries a reason, so you can see why it is there and disagree with it if you like.</p>
-  <p>With Sinew Pro and an Oura Ring connected, the ranking is also adjusted by today's readiness: on a day the ring says to go lighter, the plan is tuned accordingly. See <a href="#oura">section 10</a>.</p>
+  <p>With Sinew Pro and an Oura Ring connected, the ranking is also adjusted by today's readiness: on a day the ring says to go lighter, the plan is tuned accordingly. See <a href="#oura">section 11</a>.</p>
 
-  <div class="section"><h2 id="readout">9. The readout and on-device intelligence</h2></div>
+  <div class="section"><h2 id="readout">10. The readout and on-device intelligence</h2></div>
   <p><strong>Progress → Readout</strong> is a narrative of where your training stands, written by the app's <strong>built-in coach</strong> — a rules-based engine that assesses every trend. It works on any iPhone the app runs on.</p>
   <p>With Sinew Pro, <strong>Settings → Intelligence</strong> lets Apple Intelligence write that narrative instead. It runs entirely on your iPhone using Apple's Foundation Models: nothing is sent to Apple, to us, or to anyone else, the app makes no network request to do it, and it is never used for advertising or model training.</p>
   <p>It is <strong>off by default</strong>. It needs a compatible iPhone with Apple Intelligence enabled. On any other device — or if the model is not available — Sinew uses its built-in coach instead and works exactly the same. The readout is clearly labelled with which one produced it; the fallback is never silent.</p>
 
-  <div class="section"><h2 id="oura">10. Oura Ring (Pro)</h2></div>
+  <div class="section"><h2 id="oura">11. Oura Ring (Pro)</h2></div>
   <p>Entirely optional. With a ring connected, your readiness, sleep and HRV are turned into one daily training call that appears on the Home tab before you train.</p>
   <h3>Connecting</h3>
   <ol>
@@ -189,7 +223,7 @@
   </table></div>
   <p>The call is informational. It is built from the ring's readings and does not know how you feel; if the two disagree, trust yourself.</p>
 
-  <div class="section"><h2 id="units">11. Units, increments and the rest timer</h2></div>
+  <div class="section"><h2 id="units">12. Units, increments and the rest timer</h2></div>
   <div class="table-wrap"><table>
     <thead>
       <tr><th scope="col">Setting</th><th scope="col">What it does</th></tr>
@@ -210,7 +244,7 @@
   </table></div>
   <p>Changing the unit changes how weights are shown; the increment then applies in that unit, so a 2.5 step is 2.5&nbsp;kg or 2.5&nbsp;lb depending on what you have chosen.</p>
 
-  <div class="section"><h2 id="data">12. Backup, import and delete</h2></div>
+  <div class="section"><h2 id="data">13. Backup, import and delete</h2></div>
   <p>Your data is stored on your device, so backing it up is your job rather than ours. That is the direct cost of there being no server, and it is worth stating plainly.</p>
   <ul>
     <li><strong>Export backup</strong> hands a copy to the iOS share sheet — Files, AirDrop or email.</li>
@@ -219,7 +253,7 @@
   </ul>
   <p>Export a backup periodically. There is no cloud copy and nobody else holds one for you. A backup never contains your Oura sign-in: that is held in the device keychain and stays there.</p>
 
-  <div class="section"><h2 id="pro">13. Sinew Pro</h2></div>
+  <div class="section"><h2 id="pro">14. Sinew Pro</h2></div>
   <p>Sinew is <strong>free for 7 days from your first logged session</strong>, with every feature open, no purchase and no card. The clock starts when you save your first workout or cardio session; Home and Settings show how many days are left. When the 7 days end, the app shows the Sinew Pro screen and nothing else until you choose a plan or restore an earlier purchase. Everything you logged stays on your phone and can be exported from that screen.</p>
   <p>Sinew Pro is the whole app: unlimited workouts and cardio, the full exercise library, custom exercises, templates, the rest timer, Apple Health, trends over all of your history with the built-in coach, a 12-week muscle-balance view and suggestions, the Oura Ring integration, readiness-adjusted suggestions, the Apple Intelligence readout, and backups.</p>
   <h3>Buying it</h3>
@@ -231,7 +265,7 @@
     <li><strong>Refunds</strong> are handled by Apple under its own terms.</li>
   </ul>
 
-  <div class="section"><h2 id="help">14. When something is wrong</h2></div>
+  <div class="section"><h2 id="help">15. When something is wrong</h2></div>
   <p>Sinew collects no diagnostics and sends us nothing on its own, so a report is only as good as what you tell us. Include your device model and iOS version (<strong>iOS Settings → General → About</strong>), the Sinew version from its own Settings screen, what you did, what you expected, and what happened instead. A screenshot helps if it is something you can see.</p>
   <p>If the app has crashed, <strong>Settings → Support</strong> can email us a crash report. You see the email before it is sent, and nothing goes anywhere unless you send it.</p>
   <p>Please do not send your backup export unless we ask — it contains your whole training history. If a problem genuinely needs it we will say so, and explain what we will do with it and when we will delete it.</p>
